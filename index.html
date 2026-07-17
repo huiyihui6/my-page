@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang='zh-CN'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>黄渝淏 · 简历</title>
+    <!-- 使用与参考风格一致的极简字体与干净排版 -->
+    <link rel='preconnect' href='https://fonts.googleapis.com'>
+    <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+    <link href='https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap' rel='stylesheet'>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            color: #1a1a1a;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+            border-radius: 16px;
+        }
+
+        .header {
+            border-bottom: 1px solid #eaeaea;
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .header .sub {
+            font-size: 0.95rem;
+            color: #555;
+            background: #f0f0f0;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 280px;
+            gap: 2.5rem;
+        }
+
+        @media (max-width: 700px) {
+            .grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .main-col section {
+            margin-bottom: 2.2rem;
+        }
+
+        .section-title {
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #888;
+            margin-bottom: 0.75rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.35rem;
+        }
+
+        .bio {
+            font-size: 0.98rem;
+            color: #222;
+            background: #f8f8f8;
+            padding: 1.2rem 1.4rem;
+            border-radius: 12px;
+            margin-bottom: 1.8rem;
+        }
+
+        .bio strong {
+            font-weight: 600;
+        }
+
+        .entry {
+            margin-bottom: 1.2rem;
+        }
+
+        .entry-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            font-weight: 500;
+            margin-bottom: 0.15rem;
+        }
+
+        .entry-title {
+            font-weight: 600;
+        }
+
+        .entry-meta {
+            color: #555;
+            font-weight: 400;
+            font-size: 0.9rem;
+        }
+
+        .entry-desc {
+            font-size: 0.95rem;
+            color: #2c2c2c;
+            padding-left: 0.2rem;
+        }
+
+        .entry-desc ul {
+            list-style: none;
+            padding-left: 0.2rem;
+            margin-top: 0.2rem;
+        }
+
+        .entry-desc li {
+            position: relative;
+            padding-left: 1.2rem;
+            margin-bottom: 0.2rem;
+            font-size: 0.94rem;
+        }
+
+        .entry-desc li::before {
+            content: '·';
+            position: absolute;
+            left: 0.1rem;
+            color: #888;
+            font-weight: 300;
+        }
+
+        .highlight-badge {
+            display: inline-block;
+            background: #eaeef3;
+            padding: 0.1rem 0.7rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #1f3a5f;
+            margin-top: 0.25rem;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem 0.6rem;
+            margin-top: 0.5rem;
+        }
+
+        .skill-tag {
+            background: #f0f2f5;
+            padding: 0.15rem 0.9rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            color: #1e1e1e;
+        }
+
+        .side-col .section-title {
+            margin-top: 0.2rem;
+        }
+
+        .timeline-item {
+            font-size: 0.92rem;
+            padding: 0.6rem 0 0.6rem 0.8rem;
+            border-left: 2px solid #d0d7de;
+            margin-bottom: 0.1rem;
+        }
+
+        .timeline-item .date {
+            font-weight: 500;
+            color: #1f3a5f;
+            display: inline-block;
+            min-width: 70px;
+        }
+
+        .timeline-item .content {
+            display: inline;
+        }
+
+        .paper-card {
+            background: #f7f9fc;
+            padding: 1rem 1.2rem;
+            border-radius: 12px;
+            margin-top: 1rem;
+        }
+
+        .paper-card .title {
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .paper-card .authors {
+            font-size: 0.85rem;
+            color: #3d3d3d;
+        }
+
+        .paper-card .venue {
+            font-size: 0.8rem;
+            color: #1f3a5f;
+            font-weight: 500;
+        }
+
+        .paper-card .links {
+            margin-top: 0.3rem;
+            font-size: 0.85rem;
+        }
+
+        .paper-card .links a {
+            color: #1a5c9e;
+            text-decoration: none;
+            margin-right: 1rem;
+        }
+
+        .paper-card .links a:hover {
+            text-decoration: underline;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #ececec;
+            margin: 1.5rem 0 1rem 0;
+        }
+
+        .footer-note {
+            font-size: 0.85rem;
+            color: #888;
+            text-align: right;
+            border-top: 1px solid #f0f0f0;
+            padding-top: 1.2rem;
+            margin-top: 1.5rem;
+        }
+
+        @media (max-width: 480px) {
+            .container { padding: 1.5rem 1rem; }
+            .header h1 { font-size: 1.8rem; }
+        }
+        .lang-btn {
+            padding: 0.25rem 0.6rem;
+            border-radius: 6px;
+            border: 1px solid transparent;
+            background: transparent;
+            cursor: pointer;
+            font-weight: 600;
+            color: #1f3a5f;
+        }
+        .lang-btn:hover { background: rgba(31,58,95,0.05); }
+        .lang-btn.active {
+            background: #1f3a5f;
+            color: #fff;
+            border-color: rgba(0,0,0,0.04);
+        }
+    </style>
+</head>
+<body>
+<div class='container'>
+    <div class='header'>
+        <h1 data-i18n="name">黄渝淏</h1>
+        <div style="display:flex; gap:0.6rem; align-items:center;">
+            <span class='sub' data-i18n="contact">hyh06031@qq.com · 19092826918</span>
+            <div style="display:flex; gap:0.4rem; margin-left:0.4rem;">
+                <button id="btn-zh" class="lang-btn" aria-pressed="false">中文</button>
+                <button id="btn-en" class="lang-btn" aria-pressed="false">EN</button>
+            </div>
+        </div>
+    </div>
+
+    <div class='grid'>
+        <div class='main-col'>
+            <div class='bio' data-i18n="bio">
+                <strong>求职意向：Java开发</strong> · 期望薪资 4-7K · 期望城市 武汉<br>
+                具备扎实计算机基础，熟悉数据结构、计算机网络、操作系统等核心理论；
+                熟练使用 Java/C# 及配套框架；掌握数据库增删改查与简单索引优化；
+                拥有完整的课程设计/个人项目经验，走过需求、编码、调试、测试全流程。
+            </div>
+
+            <section>
+                <div class='section-title' data-i18n="education_title">教育经历</div>
+                <div class='entry'>
+                    <div class='entry-header'>
+                        <span class='entry-title' data-i18n="education_institution">襄阳汽车职业技术学院 · 软件技术</span>
+                        <span class='entry-meta'>2024 – 2027</span>
+                    </div>
+                    <div class='entry-desc'>
+                        大专 · 专业排名前 20%<br>
+                        主修课程：数据结构、网页设计与制作、Java程序设计、JavaWeb应用开发、软件测试<br>
+                        在校担任劳动委员，获“优秀班干部”称号，分析和解决问题能力强。
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class='section-title' data-i18n="projects_title">项目经历</div>
+                <div class='entry'>
+                    <div class='entry-header'>
+                        <span class='entry-title' data-i18n="project_1_title">图书管理系统开发</span>
+                        <span class='entry-meta'>2026.5 · 课程实训</span>
+                    </div>
+                    <div class='entry-desc' data-i18n="project_1_desc">
+                        <span style='background: #eef2f7; padding:0.1rem 0.6rem; border-radius:12px; font-size:0.85rem;'>Vue + SpringBoot + MySQL</span>
+                        <ul>
+                            <li>独立完成数据库表设计及用户登录/注册接口开发</li>
+                            <li>使用 JWT 实现前后端鉴权</li>
+                            <li><strong>亮点</strong>：修复表单重复提交 Bug，使用 Postman 完成全套接口测试</li>
+                        </ul>
+                    </div>
+                </div>
+                <div style='font-size:0.9rem; color:#555; margin-top:0.2rem; padding-left:0.2rem;'>
+                    <span class='highlight-badge'>个人练手项目</span> 完整走过全流程，具备独立开发能力。
+                </div>
+            </section>
+
+            <section>
+                <div class='section-title' data-i18n="skills_title">专业技能</div>
+                <div class='skill-tags'>
+                    <span class='skill-tag'>Java</span>
+                    <span class='skill-tag'>C/C++</span>
+                    <span class='skill-tag'>HTML5 / JavaScript</span>
+                    <span class='skill-tag'>Web前端</span>
+                    <span class='skill-tag'>Android</span>
+                    <span class='skill-tag'>MySQL</span>
+                    <span class='skill-tag'>SpringBoot</span>
+                    <span class='skill-tag'>Vue</span>
+                    <span class='skill-tag'>Postman</span>
+                    <span class='skill-tag'>日语</span>
+                </div>
+                <div style='margin-top:0.6rem; font-size:0.9rem; color:#333;'>
+                    <span class='skill-tag' style='background:#e0e7ef;'>网络管理员</span>
+                    <span class='skill-tag' style='background:#e0e7ef;'>驾驶证 C1</span>
+                </div>
+            </section>
+        </div>
+
+        <div class='side-col'>
+            <section>
+                <div class='section-title' data-i18n="timeline_title">动态</div>
+                <div class='timeline-item'>
+                    <span class='date'>2026.5</span>
+                    <span class='content' data-i18n="timeline_item_1">图书管理系统开发（课程实训）完成，掌握前后端分离开发流程</span>
+                </div>
+                <div class='timeline-item'>
+                    <span class='date'>2025.12</span>
+                    <span class='content' data-i18n="timeline_item_2">获“优秀班干部”称号</span>
+                </div>
+                <div class='timeline-item'>
+                    <span class='date'>2025.9</span>
+                    <span class='content' data-i18n="timeline_item_3">专业排名进入前 20%</span>
+                </div>
+                <div class='timeline-item'>
+                    <span class='date'>2024.9</span>
+                    <span class='content' data-i18n="timeline_item_4">入学襄阳汽车职业技术学院 · 软件技术专业</span>
+                </div>
+            </section>
+
+            <section style='margin-top: 1.8rem;'>
+                <div class='section-title' data-i18n="achievements_title">代表性成果</div>
+                <div class='paper-card'>
+                    <div class='title' data-i18n="paper_title">图书管理系统 · 全栈开发</div>
+                    <div class='authors' data-i18n="paper_authors">独立完成 | Vue + SpringBoot + MySQL</div>
+                    <div class='venue' data-i18n="paper_venue">课程实训项目 · 2026.5</div>
+                    <div class='links'>
+                        <span style='color:#1a5c9e;' data-i18n="link_api">[接口文档]</span>
+                        <span style='color:#1a5c9e;' data-i18n="link_source">[项目源码]</span>
+                    </div>
+                    <div style='font-size:0.85rem; margin-top:0.4rem; color:#2c3e50;'>
+                        <span data-i18n="paper_features">✅ JWT鉴权 · 表单防重复提交 · Postman全量测试</span>
+                    </div>
+                </div>
+                <div style='margin-top: 0.8rem; font-size:0.9rem; background:#fafbfc; padding:0.6rem 1rem; border-radius:10px;'>
+                    <span style='font-weight:500;'>个人博客 / 练手项目</span><br>
+                    <span style='color:#444;'>完整走过需求→编码→调试→测试全流程</span>
+                </div>
+            </section>
+
+            <div style='margin-top: 2rem; font-size:0.9rem; color:#555; border-top:1px solid #eee; padding-top:0.8rem;'>
+                <div>📧 hyh06031@qq.com</div>
+                <div>📞 19092826918</div>
+            </div>
+        </div>
+    </div>
+
+    <div class='footer-note'>
+        <span data-i18n="footer">黄渝淏 · Java开发 · 武汉</span>
+    </div>
+</div>
+<script>
+    // 翻译字典（仅覆盖需要替换的项）
+    const i18n = {
+        en: {
+            name: 'Huang Yuhai',
+            contact: 'hyh06031@qq.com · +86 19092826918',
+            timeline_title: 'Updates',
+            timeline_item_1: 'Completed library management system (course project), familiar with front-end/back-end separation.',
+            timeline_item_2: 'Awarded "Excellent Class Cadre"',
+            timeline_item_3: 'Ranked top 20% in major',
+            timeline_item_4: 'Enrolled in Xiangyang Automotive Vocational College · Software Technology',
+            paper_title: 'Library Management System · Full-stack',
+            paper_authors: 'Solo | Vue + SpringBoot + MySQL',
+            paper_venue: 'Course Project · 2026.5',
+            link_api: '[API Docs]',
+            link_source: '[Source Code]',
+            paper_features: '✅ JWT auth · Prevent duplicate form submits · Full Postman tests',
+            footer: 'Huang Yuhai · Java Developer · Wuhan',
+            bio: 'Seeking position: Java Developer · Expected salary 4-7K · Wuhan\nSolid CS fundamentals, familiar with data structures, networks, OS; proficient in Java/C# and frameworks; experienced with DB CRUD and basic indexing; full project lifecycle experience.',
+            education_title: 'Education',
+            education_institution: 'Xiangyang Automotive Vocational College · Software Technology',
+            projects_title: 'Projects',
+            project_1_title: 'Library Management System Development',
+            project_1_desc: 'Vue + SpringBoot + MySQL\n• Designed DB schema and implemented auth and user APIs.\n• Used JWT for auth.\n• Fixed duplicate form submit bug; full API testing with Postman.',
+            skills_title: 'Skills',
+            achievements_title: 'Representative Work'
+        }
+    };
+
+    // 收集要翻译的元素并缓存原始中文文本
+    const transEls = Array.from(document.querySelectorAll('[data-i18n]'));
+    transEls.forEach(el => {
+        if (!el.dataset.origText) el.dataset.origText = el.textContent.trim();
+    });
+
+    const btnZh = document.getElementById('btn-zh');
+    const btnEn = document.getElementById('btn-en');
+
+    const defaultLang = localStorage.getItem('lang') || (navigator.language && navigator.language.startsWith('en') ? 'en' : 'zh');
+
+    function applyTranslations(lang) {
+        if (lang === 'en') document.documentElement.lang = 'en';
+        else document.documentElement.lang = 'zh-CN';
+
+        transEls.forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            if (lang === 'en' && i18n.en[key]) {
+                // allow line breaks for longer content
+                el.textContent = i18n.en[key];
+            } else {
+                // restore original Chinese
+                el.textContent = el.dataset.origText || el.textContent;
+            }
+        });
+
+        // update active button styles
+        if (btnEn && btnZh) {
+            if (lang === 'en') {
+                btnEn.classList.add('active'); btnEn.setAttribute('aria-pressed','true');
+                btnZh.classList.remove('active'); btnZh.setAttribute('aria-pressed','false');
+            } else {
+                btnZh.classList.add('active'); btnZh.setAttribute('aria-pressed','true');
+                btnEn.classList.remove('active'); btnEn.setAttribute('aria-pressed','false');
+            }
+        }
+    }
+
+    if (btnEn && btnZh) {
+        btnEn.addEventListener('click', () => {
+            localStorage.setItem('lang','en');
+            applyTranslations('en');
+        });
+        btnZh.addEventListener('click', () => {
+            localStorage.setItem('lang','zh');
+            applyTranslations('zh');
+        });
+    }
+
+    // 初始化
+    applyTranslations(defaultLang === 'en' ? 'en' : 'zh');
+</script>
+</body>
+</html>
